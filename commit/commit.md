@@ -20,5 +20,9 @@ Some things to keep in mind:
 - Main Title, copy from Home, 72px size
 - Add a Summary
 <pre>
-\<details\>\<summary\>summary\</summary\>\</details\>
+
+\<details\>
+        \<summary\> summary \</summary\>
+\</details\>
+
 </pre>
