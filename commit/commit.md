@@ -21,8 +21,8 @@ Some things to keep in mind:
 - Add a Summary
 <pre>
 
-\<details>
+details>
         \<summary> summary \</summary>
-\</details>
+/details>
 
 </pre>
