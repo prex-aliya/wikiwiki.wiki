@@ -15,12 +15,12 @@ WARNING: Under Construction<br>
 \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 </p>
 
+WikiWiki is a wikipedia about other wikis, sources of knowledge, and guides to
+help get others off their feet on any topic, whilst also giving sources and or
+wikis to help guide you; along with the information contained within the
+website, it will be made without a framework, static, and with minimal,
+hopefully no, JavaScript.
 
-wikiwiki is a wiki about wiki's and other sources of
-knowledge to help anyone get off there feet on any topic; or at least that's the
-idea.
-
-Currently lacking.
 
 <!--
 - TODO: add these topics
