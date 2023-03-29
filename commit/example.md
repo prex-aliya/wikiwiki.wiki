@@ -9,6 +9,7 @@ tags: ['desired tag 1', 'desired tag 2']
 
 -->
 
+<pre>
 # Title
 
 \<summary\>
