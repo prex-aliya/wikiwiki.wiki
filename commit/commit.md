@@ -7,7 +7,7 @@
 The first step is to get a local clone of this repository:
 
 <center>
-<img src="/pix/commit-clonewiki.png"></img>
+[[/pix/commit-clonewiki.png]]
 </center>
 
 After which either, create a new directory for a topic, or add a file to a
