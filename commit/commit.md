@@ -13,3 +13,5 @@ article, then just do so.
 ## Format
 
 <iframe src="/commit/example.md"></iframe>
+
+[[/commit/example.md]]
