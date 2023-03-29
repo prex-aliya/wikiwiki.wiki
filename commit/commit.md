@@ -20,9 +20,11 @@ Some things to keep in mind:
 - Main Title, copy from Home, 72px size
 - Add a Summary, with details brackes, and name "summary"
 - Add heading to markdown file
+```
         ---
         title: "TITLE"
         date: 2023-03-25
         description: ""
         tags: ['desired tag 1', 'desired tag 2']
         ---
+```
