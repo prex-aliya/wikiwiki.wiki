@@ -1,4 +1,6 @@
-<h1 align="center" style="font-size:72px"><a href="https://prex-aliya.github.io/index.html">Wiki Wiki</a></h1>
+<h1 align="center" style="font-size:72px">
+        <a href="https://prex-aliya.github.io/index.html">How To Commit</a>
+</h1>
 
 # Git a clone
 
