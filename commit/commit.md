@@ -18,13 +18,4 @@ Look at example.md in the same directory as commit.
 Some things to keep in mind:
 - Two spaces before a title
 - Main Title, copy from Home, 72px size
-- Add a Summary
-<pre>
-
-details
-        summary
-                summary
-        summary
-details
-
-</pre>
+- Add a Summary, with details brackes, and name "summary"
