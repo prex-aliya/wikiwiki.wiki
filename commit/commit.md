@@ -12,4 +12,4 @@ article, then just do so.
 
 ## Format
 
-<iframe src="example.md"></iframe>
+<iframe src="/commit/example.md"></iframe>
